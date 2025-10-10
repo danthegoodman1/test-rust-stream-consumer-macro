@@ -1,0 +1,7 @@
+[workspace]
+members = [
+    "app",
+    "consumer-registry",
+    "consumer-macros",
+]
+resolver = "2"
